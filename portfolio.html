@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitch Kioko | Aspiring Cybersecurity Professional</title>
+    <meta name="description" content="Mitch Kioko — IT student and aspiring cybersecurity professional.">
+    <link rel="stylesheet" href="style-trial.css">
+    <script src="script-trial.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <nav aria-label="Primary">
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <span aria-hidden="true">☰</span>
+            </button>
+
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section id="home" class="hero">
+            <h1>Hi, I'm Mitch Kioko</h1>
+            <p>Aspiring Cybersecurity Professional | IT Student</p>
+            <p>Welcome to my webpage where you can learn more about me and my work.</p>
+            <a href="#projects" class="button">View My Projects</a>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am an Information Technology student with a keen interest in Software Engineering,
+               Networking, and Cybersecurity.</p>
+
+            <p id="more-about-text" hidden>
+                I am currently pursuing my degree and gaining practical experience in the field,
+                enhancing my skills one project at a time. I enjoy building small tools,
+                designing databases, and configuring networks — and I'm always looking for the
+                next thing to learn.
+            </p>
+
+            <button id="more-about-btn"
+                    class="button"
+                    aria-expanded="false"
+                    aria-controls="more-about-text">
+                Learn More About Me
+            </button>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <p>Here are some of the projects I have worked on:</p>
+            <ul class="projects-container">
+                <li class="project"><a href="project1.html">Project 1: Student Result Processor</a></li>
+                <li class="project"><a href="project2.html">Project 2: Personal Portfolio Website</a></li>
+                <li class="project"><a href="project3.html">Project 3: PostgreSQL Database Design</a></li>
+                <li class="project"><a href="project4.html">Project 4: Network Configuration and Routing</a></li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <p>I have developed a range of skills through my coursework and projects, including:</p>
+            <div class="skills-container">
+                <div class="skill-card">Programming Languages: Python, C++</div>
+                <div class="skill-card">Web Development (Beginner): HTML, CSS, JavaScript</div>
+                <div class="skill-card">Database Management: SQL, PostgreSQL, XAMPP, MS Access</div>
+                <div class="skill-card">Networking: TCP/IP, VLANs, STP, EtherChannel</div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>If you would like to get in touch, use the form below or reach me through
+               any of the methods listed.</p>
+
+            <address>
+                <ul class="contact-list">
+                    <li>Phone: <a href="tel:+254748294188">0748 294 188</a></li>
+                    <li>Email: <a href="mailto:mitchkioko@gmail.com">mitchkioko@gmail.com</a></li>
+                    <li>LinkedIn: <a href="https://www.linkedin.com/in/mitchkioko/" target="_blank" rel="noopener noreferrer">Mitch Kioko</a></li>
+                    <li>GitHub: <a href="https://github.com/mitch-kioko" target="_blank" rel="noopener noreferrer">Mitch Kioko</a></li>
+                </ul>
+            </address>
+
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name"
+                           autocomplete="name" required aria-required="true"
+                           aria-describedby="name-error">
+                    <span id="name-error" class="error-text" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email"
+                           autocomplete="email" inputmode="email"
+                           required aria-required="true"
+                           aria-describedby="email-error">
+                    <span id="email-error" class="error-text" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message"
+                              rows="5" maxlength="300" required aria-required="true"
+                              aria-describedby="char-count message-error"></textarea>
+                    <span id="char-count" class="char-count" aria-live="polite">0/300</span>
+                    <span id="message-error" class="error-text" role="alert"></span>
+                </div>
+
+                <button type="submit" class="button">Send Message</button>
+                <p id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Mitch Kioko. My personal website.</p>
+    </footer>
+</body>
+</html>
